@@ -1,9 +1,9 @@
 # Combined Ads, Trackers, & Reject Rules
 
 ### 📊 Statistik Pembaruan Terakhir
-* **Waktu Pembaruan:** 2026-12-27 04:28:11 UTC
-* **Total Domain Unik:** **368585 domain**
-* **Aturan Path Diabaikan (Anti False-Positive):** 21036 baris
+* **Waktu Pembaruan:** 2026-12-27 17:48:59 UTC
+* **Total Domain Unik:** **368831 domain**
+* **Aturan Path Diabaikan (Anti False-Positive):** 21038 baris
 
 ### 📁 File Output & Kompatibilitas
 
